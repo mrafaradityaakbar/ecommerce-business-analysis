@@ -1,0 +1,19 @@
+# Olist data (CC BY-NC-SA 4.0, download from Kaggle)
+data/raw/
+data/processed/
+
+# Personal study notes
+notes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
